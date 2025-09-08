@@ -1,0 +1,2 @@
+
+!function(t,e){function r(t){this.params||(this.params={});const e=this.params.ext_headers||(this.params.ext_headers={});e.traffic||(e.traffic="drz-replatform"),t()}if(e.mtop)e.mtop.middlewares.push(r);else{if(!window.Proxy||e.mtop)throw new Error("Please load lib-mtop.js first!");{const t={set:function(t,e,s,i){return"middlewares"===e&&s.push(r),Reflect.set(t,e,s,i)}},s={set:function(e,r,s,i){return"mtop"===r?(s=new Proxy(s,t),Reflect.set(e,r,s,i)):Reflect.set(e,r,s,i)}};window.lib=new Proxy(e,s)}}}(window,window.lib||(window.lib={}));

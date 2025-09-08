@@ -1,0 +1,6 @@
+//g.lazcdn.com/g/??lzd/assets/0.0.7/dpl-buyeruikit/2.0.1/next-noreset-1.css,lzd/assets/0.0.7/dpl-buyeruikit/2.0.1/next-noreset-2.css,lazada/lazada-product-detail/1.7.5/index/index.css
+//g.lazcdn.com/g/lzdfe/pdp-platform/0.1.28/pc.css
+//g.lazcdn.com/g/lzdfe/pdp-modules/1.5.31/pc-mod.css
+//g.lazcdn.com/g/psolution/lzd-head-foot/1.2.0/css/main.css
+//g.lazcdn.com/g/psolution/lzd-head-foot/1.2.0/css/p_index-index.css
+//g.lazcdn.com/g/lazada-search-fe/lzd-searchbox/0.4.13/index.css

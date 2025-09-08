@@ -1,0 +1,19 @@
+
+POST /api/auth/register|login|logout 
+
+GET /api/profile  # user profile
+
+POST /api/humanize # home page
+
+GET /api/blog/blog_title_name # single blog post here
+
+GET /api/blog # all blog here
+
+GET /api/history  # user all history here
+
+POST /api/billing/checkout  # this is for Subcribe
+
+GET /api/usage  # Responsible Use of this web site
+
+GET /api/pricing # all type subscription plan here
+

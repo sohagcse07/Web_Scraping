@@ -1,0 +1,1 @@
+window.__lzd__svg__cssinject__ = true;
