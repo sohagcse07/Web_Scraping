@@ -20,6 +20,11 @@ It extracts useful data like **headings, product titles, and images** from websi
   - Image downloads (product/game photos)  
 
 ---
+![Screenshot](https://github.com/sohagcse07/Web_Scraping/blob/95d44dda292c4d2ba30e19e0161927c4fd325ac8/event_images/image_3.jpg)
+
+Sample Scraping Image from Daraz Productlink
+
+
 
 ## 🛠️ Technologies Used
 - **Python 3.x**
