@@ -1,4 +1,4 @@
-# 🌐 Web Scraping Project (Apple, Play Store , Daraz & Any Web Sites)
+# 🌐 Web Scraping Project (Apple, Play Store , Daraz & Any Web Site)
 
 This project is a **web scraping tool** built with `Python` using **BeautifulSoup**, **Requests**, and **Selenium**.  
 It extracts useful data like **headings, product titles, and images** from websites such as:
